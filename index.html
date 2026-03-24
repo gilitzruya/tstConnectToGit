@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>אפליקציה עם שני כפתורים</title>
+  <title>אפליקציה עם כפתור אחד</title>
   <style>
     body {
       margin: 0;
@@ -43,21 +43,15 @@
 <body>
   <main class="app">
     <button id="showTextButton">לחץ כאן</button>
-    <button id="showSecondTextButton">כפתור שני</button>
     <p id="message"></p>
   </main>
 
   <script>
     const button = document.getElementById("showTextButton");
-    const secondButton = document.getElementById("showSecondTextButton");
     const message = document.getElementById("message");
 
     button.addEventListener("click", () => {
       message.textContent = "לא אכפת לי";
-    });
-
-    secondButton.addEventListener("click", () => {
-      message.textContent = "הוא עושה את שלו ואני עושה את שלי";
     });
   </script>
 </body>
